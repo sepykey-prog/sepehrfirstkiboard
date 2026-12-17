@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>پروژه کیبورد</title>
+    <link rel="stylesheet" href="proje5-5.css">
+    <script src="projr5-5-5.js"></script>
+</head>
+<body>
+    <h1 id="pp">my first keyboard </h1>
+    <div id="q">
+    <textarea type="text" id="texts"></textarea>
+    </div>
+    <h1></h1>
+    <div class="kiboard">
+    <button class="v" onclick="writetext('1','1')">1</button>
+    <button class="v" onclick="writetext('2','2')">2</button>
+    <button class="v" onclick="writetext('3','3')">3</button>
+    <button class="v" onclick="writetext('4','4')">4</button>
+    <button class="v" onclick="writetext('5','5')">5</button>
+    <button class="v" onclick="writetext('6','6')">6</button>
+    <button class="v" onclick="writetext('7','7')">7</button>
+    <button class="v" onclick="writetext('8','8')">8</button>
+    <button class="v" onclick="writetext('9','9')">9</button>
+    <button class="v" onclick="writetext('0','0')">0</button>
+    <br>
+    <button class="b" onclick="writetext('q','ض')" data-en="q" data-fa="ض">q</button>
+    <button class="b" onclick="writetext('w','ص')" data-en="w" data-fa="ص">w</button>
+    <button class="b" onclick="writetext('e','ث')" data-en="e" data-fa="ث">e</button>
+    <button class="b" onclick="writetext('r','ق')" data-en="r" data-fa="ق">r</button>
+    <button class="b" onclick="writetext('t','ف')" data-en="t" data-fa="ف">t</button>
+    <button class="b" onclick="writetext('y','غ')" data-en="y" data-fa="غ">y </button>
+    <button class="b" onclick="writetext('u','ع')" data-en="u" data-fa="ع">u</button>
+    <button class="b" onclick="writetext('i','ه')" data-en="i" data-fa="ه">i</button>
+    <button class="b" onclick="writetext('o','خ')" data-en="o" data-fa="خ">o</button>
+    <button class="b" onclick="writetext('p','ح')" data-en="p" data-fa="ح">p</button>
+    <button class="b" onclick="writetext('[','ج')" data-en="[" data-fa="ج">[</button>
+    <button class="b" onclick="writetext(']','ج')" data-en="]" data-fa="چ">]</button>
+    <button class="b" onclick="writetext('/','پ')" data-en="/" data-fa="پ">/</button>
+    <br>
+    <button class="b" onclick="writetext('a','ش')" data-en="a" data-fa="ش">a</button>
+    <button class="b" onclick="writetext('s','س')" data-en="s" data-fa="س">s</button>
+    <button class="b" onclick="writetext('d','ی')" data-en="d" data-fa="ی">d</button>
+    <button class="b" onclick="writetext('f','ب')" data-en="f" data-fa="ب">f</button>
+    <button class="b" onclick="writetext('g','ل')" data-en="g" data-fa="ل">g</button>
+    <button class="b" onclick="writetext('h','ا')" data-en="h" data-fa="ا">h</button>
+    <button class="b" onclick="writetext('j','ت')" data-en="j" data-fa="ت">j</button>
+    <button class="b" onclick="writetext('k','ن')" data-en="k" data-fa="ن">k</button>
+    <button class="b" onclick="writetext('l','م')" data-en="l" data-fa="م">l</button>
+    <button class="b" onclick="writetext(';','ک')" data-en=";" data-fa="ک">;</button>
+    <button class="b" onclick="writetext('?','گ')" data-en="?" data-fa="گ">?</button>
+    <button class="b" onclick="writetext('.','ژ')" data-en="." data-fa="ژ">.</button>
+    <br>
+    <button class="k" onclick="cleartext()">clear</button>
+    <button class="b" onclick="writetext('z','ظ')" data-en="z" data-fa="ظ">z</button>
+    <button class="b" onclick="writetext('x','ط')" data-en="x" data-fa="ط">x</button>
+    <button class="b" onclick="writetext('c','ز')" data-en="c" data-fa="ز">c</button>
+    <button class="b" onclick="writetext('v','ر')" data-en="v" data-fa="ر">v</button>
+    <button class="b" onclick="writetext('b','ذ')" data-en="b" data-fa="ذ">b</button>
+    <button class="b" onclick="writetext('n','د')" data-en="n" data-fa="د">n</button>
+    <button class="b" onclick="writetext('m','ئ')" data-en="m" data-fa="ئ">m</button>
+    <button class="b" onclick="writetext(',','و')" data-en="," data-fa="و">,</button>
+    <button class="k" onclick="backspace()">back</button>
+    <br>
+    <button class="t" onclick="changelanguage()">◍</button>
+    <button class="l" onclick="writetext(' ',' ')">space</button>
+    <button class="w" onclick="changeshift()" id="shift">shift</button>
+    </div>
+</body>
+</html>
